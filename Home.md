@@ -6,3 +6,4 @@ Here are some inspiration:
 - http://www.akaru.fr/
 - https://www.mindpalace.ai/?ref=onepagelove
 - https://pafolios.com/
+- https://dennissnellenberg.com/about
