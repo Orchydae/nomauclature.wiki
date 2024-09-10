@@ -5,3 +5,4 @@ Here are some inspiration:
 - https://patrickheng.com/
 - http://www.akaru.fr/
 - https://www.mindpalace.ai/?ref=onepagelove
+- https://pafolios.com/
