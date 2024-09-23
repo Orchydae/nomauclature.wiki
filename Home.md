@@ -7,3 +7,4 @@ Here are some inspiration:
 - https://www.mindpalace.ai/?ref=onepagelove
 - https://pafolios.com/
 - https://dennissnellenberg.com/about
+- https://www.anyone.events/?ref=onepagelove
