@@ -1,6 +1,6 @@
 Welcome to the nomauclature wiki!
 
-Here are some inspiration:
+Here is some inspiration:
 - https://www.mavencreative.com/work
 - https://patrickheng.com/
 - http://www.akaru.fr/
